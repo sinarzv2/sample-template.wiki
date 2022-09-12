@@ -1,1 +1,0 @@
-This is a sample template for start new project.
